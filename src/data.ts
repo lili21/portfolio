@@ -19,23 +19,12 @@ export interface WorkItem {
   secondaryLink?: SecondaryLink;
 }
 
-export interface WritingItem {
-  title: string;
-  subtitle: string;
-  period: string;
-  url: string;
-  description: string;
-  topics: string[];
-  secondaryLink?: SecondaryLink;
-}
-
 export interface ProfileData {
   name: string;
   role: string;
   location: string;
   bio: string;
   works: WorkItem[];
-  writing: WritingItem;
   links: LinkItem[];
   footerNote: string;
 }
@@ -87,19 +76,6 @@ export const PROFILE: ProfileData = {
       stack: ['TypeScript', 'Web Audio', 'ASR Pipeline', 'LLM Minutes'],
     },
   ],
-  writing: {
-    title: '工程笔记',
-    subtitle: 'blog.xiaoli.app',
-    period: '2015–2026',
-    url: 'https://blog.xiaoli.app',
-    description:
-      '持续记录十年一线全栈与前端实践：从零实现 React Server Components、Remix SSG/ISR 缓存策略、LlamaIndex 与 LangChain 解析器，以及 AI 时代的工程师工具箱。',
-    topics: ['Next.js', 'RSC Internals', 'Remix', 'LlamaIndex', 'LangChain'],
-    secondaryLink: {
-      label: 'new-blog',
-      url: 'https://github.com/lili21/new-blog',
-    },
-  },
   links: [
     {
       label: 'Blog',
