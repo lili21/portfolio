@@ -6,4 +6,5 @@ dist/
 raw_assets/
 qa/
 scripts/
+.vercel
 .DS_Store

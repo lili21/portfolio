@@ -78,11 +78,6 @@ export const PROFILE: ProfileData = {
   ],
   links: [
     {
-      label: 'Blog',
-      handle: 'blog.xiaoli.app',
-      url: 'https://blog.xiaoli.app',
-    },
-    {
       label: 'GitHub',
       handle: 'github.com/lili21',
       url: 'https://github.com/lili21',
